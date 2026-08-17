@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+.venv/
+venv/
+
+# Generated benchmark artifacts
+artifacts/
+reports/
+*.pt
+*.onnx
+*.engine
+
+# Datasets and experiment outputs
+data/
+runs/
+datasets/
+*.cache
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

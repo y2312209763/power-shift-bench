@@ -1,0 +1,11 @@
+scene,metric
+baseline,0.860
+gamma_light,0.851
+gamma_medium,0.824
+gamma_heavy,0.762
+foggy,0.748
+night,0.721
+highspeed,0.735
+transmission,0.769
+occlusion_scene,0.704
+extreme,0.665
